@@ -25,7 +25,7 @@ jobs:
       contents: read
     runs-on: ubuntu-latest
     steps:
-      - uses: UCL-MIRSG/.github/actions/linting@9c29116f810638e4fbe36b70dea9e0d506fa9d56 # v0
+      - uses: UCL-MIRSG/.github/actions/linting@03819f6b0c5db75bc675ff19628b90c5a42e1fa3 # v0
         with:
           pre-commit-config: ./.pre-commit-config.yaml
           ansible-roles-config: ./configure/playbooks/roles/requirements.yml
