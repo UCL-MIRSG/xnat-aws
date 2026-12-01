@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 2
     steps:
       - name: Check links
-        uses: UCL-MIRSG/.github/actions/links@9c29116f810638e4fbe36b70dea9e0d506fa9d56 # v0
+        uses: UCL-MIRSG/.github/actions/links@03819f6b0c5db75bc675ff19628b90c5a42e1fa3 # v0
         with:
           app-id: ${{ vars.LINKS_APP_ID }}
           app-pem: ${{ secrets.LINKS_PRIVATE_KEY }} # zizmor: ignore[secrets-outside-env]
