@@ -10,7 +10,7 @@ jobs:
       contents: read
     runs-on: ubuntu-slim
     steps:
-      - uses: UCL-MIRSG/.github/actions/terraform-lock-update@03819f6b0c5db75bc675ff19628b90c5a42e1fa3 # v0
+      - uses: UCL-MIRSG/.github/actions/terraform-lock-update@b0f4a36b87b795fd2db9009eb3eae707a45843a6 # v0
         with:
           app-id: ${{ vars.TERRAFORM_LOCK_UPDATE_APP_ID }}
           app-pem: ${{ secrets.TERRAFORM_LOCK_UPDATE_APP_PRIVATE_KEY }} # zizmor: ignore[secrets-outside-env]
